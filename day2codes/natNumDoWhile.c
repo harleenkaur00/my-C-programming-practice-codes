@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
-    int n,i;
+    int n,i=1;
     printf("enter the number of natural number you want: \n");
     scanf("%d",&n);
     do{
